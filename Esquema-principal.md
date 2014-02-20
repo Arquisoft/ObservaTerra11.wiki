@@ -1,1 +1,1 @@
-![imagen del esquema principal](http://s30.postimg.org/dzq73zqf5/ASW_primer_planteamiento.jpg)
+![imagen primer planteamiento](http://s9.postimg.org/ytf9lqwjz/ASW_primer_planteamiento.jpg)
