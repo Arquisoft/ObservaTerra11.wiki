@@ -2,9 +2,9 @@ Los stakeholders o interesados, son todos los usuarios que van a dar uso de algu
 
 Lista de Stakeholders:
 
-* Equipo de desarrollo, desarrollar el proyecto y recibir una compensación económica.
-* Usuarios privilegiados, o trabajadores de la ong, que están interesados en ayudar al mundo con sus acciones altruistas, a cambio de una mínima remuneración.
-* Contratista, osea la ONG, recibir el proyecto deseado terminado y usable.
-* Los usuarios, participar en el proyecto aportando información a cambio de algún tipo de recompensa moral o prestigio individual.
-* Las asociaciones que usarán los datos recogidos, interesados en usar esos datos para realizar estadísticas y cosas así.
-* Los periodistas, interesados en difundir las noticias, para prestigio de su empresa/individual.
+* [ST01] Equipo de desarrollo, desarrollar el proyecto y recibir una compensación económica.
+* [ST02] Usuarios privilegiados, o trabajadores de la ong, que están interesados en ayudar al mundo con sus acciones altruistas, a cambio de una mínima remuneración.
+* [ST03] Contratista, osea la ONG, recibir el proyecto deseado terminado y usable.
+* [ST04] Los usuarios, participar en el proyecto aportando información a cambio de algún tipo de recompensa moral o prestigio individual.
+* [ST05] Las asociaciones que usarán los datos recogidos, interesados en usar esos datos para realizar estadísticas y cosas así.
+* [ST06] Los periodistas, interesados en difundir las noticias, para prestigio de su empresa/individual.
