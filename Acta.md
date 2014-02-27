@@ -5,5 +5,5 @@ Puntos pendientes:
 
 
 ##### 27/02/2014
-Se ha decidido la cosa esa que usa java y se llama algo como play.
-La gente está a tope y quiere aprender scala también. Good for them!
+* Se ha decidido la cosa esa que usa java y se llama algo como play.
+* La gente está a tope y quiere aprender scala también. Good for them!
