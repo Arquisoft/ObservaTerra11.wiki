@@ -65,3 +65,15 @@ Escenario de Fiabilidad:
 •	Respuesta: El sistema realizará la operación de una manera rápida y sin fallos
 •	Medida de la Respuesta: El usuario no debe abandonar el sistema debido a un largo tiempo de espera
 
+
+Escenario de Disponibilidad:
+	
+	El sistema deberá facilitar una alta disponibilidad, el portal será accesible el 90% del tiempo, en alguna de esas ocasiones la pagina no sera visible y en otras el servicio será denegado al usuario, pidiendole que trate de acceder de nuevo mas tarde.
+
+•	Fuente: Usuarios
+•	Estímulo: Interaccionar en la página
+•	Entorno: El portal es accesible en ese momento
+•	Artefacto: Sistema
+•	Respuesta: Visualizacion e interaccion con el portal o denagación de servicio
+•	Medida de la Respuesta: Tratar de denegar el servicio del Sistema el menor tiempo posible.
+
