@@ -8,3 +8,12 @@ Lista de Stakeholders:
 * [ST04] Los usuarios, participar en el proyecto aportando información a cambio de algún tipo de recompensa moral o prestigio individual.
 * [ST05] Las asociaciones que usarán los datos recogidos, interesados en usar esos datos para realizar estadísticas y cosas así.
 * [ST06] Los periodistas, interesados en difundir las noticias, para prestigio de su empresa/individual.
+
+
+Código	Stakeholder	Intereses
+ST01	Equipo de desarrollo	Desarrollar el proyecto para así obtener compensación económica
+ST02	Contratista(ONG y subdivisiones)	Recibir el proyecto terminado y usable
+ST03	Usuarios privilegiados(trabajadores de la ONG)	Introducirán la información dentro del sistema para su posterior utilización
+ST04	Usuarios	 Obtener información aportada por la ONG
+ST05	Asociaciones	Aportarán información que el propio sistema obtendrá de forma automática
+ST06	Periodistas	Difundirán la existencia del producto y obtendrán prestigio empresarial/individual
