@@ -19,4 +19,4 @@ Reparto de cuestiones la documentación:
 * ~~Atributos de calidad vs interesados.~~
 * ~~Descripción de negocio de la solución. (18.9 al 18.10 en el tocho.pdf).~~
 * ~~Escenarios de calidad. (está en la wiki)(18.10).~~
-* Vistas. (System, Página Web, Servidor y BBDD, Deployment, Paquetes).
+* Vistas. (System, Página Web, Servidor y BBDD, Deployment, Paquetes).(Hemos hecho la vista de sistema, mañana continuamos)
