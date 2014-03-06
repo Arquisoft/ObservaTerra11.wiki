@@ -14,7 +14,7 @@ Reparto de cuestiones la documentación:
 * ~~Planteamiento del problema.(Adjuntar cmap de Julio, está en github).~~
 * ~~Stakeholders. (está en la wiki).~~
 * ~~Atributos iniciales de calidad.~~
-* Planteamiento y riesgos de la solución. (del 18.5 al 18.6 en el tocho.pdf).
+* Planteamiento y riesgos de la solución. (del 18.5 al 18.6 en el tocho.pdf).**(Lo dejamos Pendiente)**
 * Lista de atributos de calidad. (tabla, está en la wiki).
 * Descripción de negocio de la solución. (18.9 al 18.10 en el tocho.pdf).
 * Escenarios de calidad. (está en la wiki)(18.10).
