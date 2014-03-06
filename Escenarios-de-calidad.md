@@ -1,12 +1,12 @@
 Para identificar los escenarios de calidad se seguirá la siguiente estructura:
 
-•	Fuente del estímulo: quien o que genera el estímulo. 
-•	Estímulo: lo que se quiere llevar a cabo.
-•	Entorno: condiciones dentro de las cuales se presenta el estímulo.
-•	Artefacto: parte del sistema que recibe el estímulo.
-•	Respuesta: actividad que ocurre luego de la llegada del estímulo.
-•	Medida de la Respuesta: criterio para testear el requerimiento.
-•	Atributo de calidad afectado: Atributo de calidad relacionado con el escenario
+	1. Fuente del estímulo: quien o que genera el estímulo. 
+	2. Estímulo: lo que se quiere llevar a cabo.
+	3. Entorno: condiciones dentro de las cuales se presenta el estímulo.
+	4. Artefacto: parte del sistema que recibe el estímulo.
+	5. Respuesta: actividad que ocurre luego de la llegada del estímulo.
+	6. Medida de la Respuesta: criterio para testear el requerimiento.
+	7. Atributo de calidad afectado: Atributo de calidad relacionado con el escenario
 
 Escenario de flexibilidad:
 	
@@ -154,7 +154,7 @@ El sistema deberá facilitar una alta disponibilidad, el portal será accesible 
 
 Escenario de Accesibilidad:
 	
-	“Usuarios de diferentes países acceden al sistema los cuales deberán adaptar su idioma”
+“Usuarios de diferentes países acceden al sistema los cuales deberán adaptar su idioma”
 
 •	Fuente: Usuario
 •	Estímulo: Establecer el idioma para el mayor número de países
