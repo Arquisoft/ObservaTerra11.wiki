@@ -23,5 +23,5 @@ Reparto de cuestiones la documentación:
 
 
 Más o menos esta todo hecho, de las vistas la pagina web la hemos metido dentro de la del servidor, y la de deployment era muy parecida a la de visión general por lo que no la hemos hecho.
-Por lo demas está todo documnetado, solo faltaria añadir la descripción de los comonentes de las vistas, que aunque creo que no es obligatorio, deberiamos hacerlo.
+Por lo demas está todo documentado, solo faltaria añadir la descripción de los componentes de las vistas, que aunque creo que no es obligatorio, deberiamos hacerlo.
 Esta el word con la documentacion y el proyecto enterprise en google drive
