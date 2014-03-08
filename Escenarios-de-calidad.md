@@ -46,7 +46,7 @@ El sistema deberá facilitar un mínimo de información al mes, con la finalidad
 
 Escenario de Testabilidad
 
-El sistema deberá facilitar la realización de pruebas sobre si los cálculos de los datos estadísticos realizados por los algoritmos son correctos.
+El sistema deberá facilitar la realización de pruebas sobre si los cálculos de los datos estadísticos realizados por los algoritmos son correctos, o de si la información obtenida es veraz.
 
 	1. Fuente: Operaciones de pruebas
 	2. Estímulo: Operaciones de comunicación de datos 
