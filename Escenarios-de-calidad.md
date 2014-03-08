@@ -34,7 +34,7 @@ El sistema debe estar abierto a la hora de realizar cambios en los algoritmos y 
 
 Escenario de Rendimiento
 
-El sistema deberá facilitar un mínimo de información al mes, con la finalidad de que los usuarios dejen de utilizar el portal por inanición. 
+El sistema deberá facilitar un mínimo de información al mes, con la finalidad de que los usuarios no dejen de utilizar el portal por inanición. 
 
 	1. Fuente: Actualización de la información
 	2. Estímulo: Actividad en la pagina web
