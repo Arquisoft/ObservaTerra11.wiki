@@ -1,0 +1,1 @@
+![imagen primer planteamiento](http://s27.postimg.org/7nbsgcobn/Untitled_Diagram.jpg)
