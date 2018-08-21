@@ -1,6 +1,6 @@
 Para identificar los escenarios de calidad se seguirá la siguiente estructura:
 
-	1. Fuente del estímulo: quien o que genera el estímulo. 
+	1. Fuente ,del estímulo: quien o que genera el estímulo. 
 	2. Estímulo: lo que se quiere llevar a cabo.
 	3. Entorno: condiciones dentro de las cuales se presenta el estímulo.
 	4. Artefacto: parte del sistema que recibe el estímulo.
